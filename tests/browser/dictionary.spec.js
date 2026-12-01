@@ -531,7 +531,7 @@ test('считает запрос из одной буквы фильтром п
   const rows = list.locator('.word-row')
   const showMore = list.getByRole('button', { name: 'Показать ещё' })
 
-  await expect(list.getByRole('heading')).toHaveText('38 слов')
+  await expect(list.getByRole('heading')).toHaveText('39 слов')
   await expect(rows).toHaveCount(10)
   await expect(rows.first()).toContainText(/^А/)
   await showMore.click()
@@ -539,7 +539,7 @@ test('считает запрос из одной буквы фильтром п
   await showMore.click()
   await expect(rows).toHaveCount(30)
   await showMore.click()
-  await expect(rows).toHaveCount(38)
+  await expect(rows).toHaveCount(39)
   await expect(showMore).toHaveCount(0)
 })
 
@@ -568,7 +568,7 @@ test('оставляет только общее число слов и не п�
 
   await expect(
     page.getByRole('button', { name: 'Показать все слова коллекции' }),
-  ).toContainText('282 слова в коллекции')
+  ).toContainText('285 слов в коллекции')
   await expect(
     page.getByRole('button', { name: 'Показать все слова коллекции' }),
   ).toContainText('Показать все')
@@ -589,7 +589,7 @@ test('открывает весь словарь и подгружает сло�
   const list = page.locator('.word-list-panel')
   const rows = list.locator('.word-row')
   await expect(list.getByText('Весь словарь', { exact: true })).toBeVisible()
-  await expect(list.getByRole('heading')).toHaveText('282 слова')
+  await expect(list.getByRole('heading')).toHaveText('285 слов')
   await expect(rows).toHaveCount(20)
 
   await list.getByRole('button', { name: 'Показать ещё 20' }).click()

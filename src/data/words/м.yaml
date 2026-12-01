@@ -69,6 +69,8 @@ words:
     relations:
       - word: Кринж
         type: related
+      - word: Не комильфо
+        type: related
   - name: Моджо
     stress:
       - 2
