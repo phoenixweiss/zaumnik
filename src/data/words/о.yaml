@@ -15,6 +15,21 @@ words:
     relations:
       - word: Догма
         type: related
+  - name: Овация
+    stress:
+      - 3
+    definition: >-
+      Бурные аплодисменты, выражающие восторг и одобрение публики. Если аплодировать можно из
+      вежливости, то овацию обычно приходится заслужить.
+    synonyms:
+      - аплодисменты
+      - рукоплескания
+    antonyms: []
+    relations:
+      - word: Клакёр
+        type: related
+      - word: Фурор
+        type: related
   - name: Огульный
     stress:
       - 3

@@ -11,7 +11,9 @@ words:
     synonyms:
       - чествование
     antonyms: []
-    relations: []
+    relations:
+      - word: Аншлаг
+        type: related
   - name: Бифуркация
     stress:
       - 7

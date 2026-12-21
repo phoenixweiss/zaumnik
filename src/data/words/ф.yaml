@@ -46,6 +46,24 @@ words:
       - кумир
     antonyms: []
     relations: []
+  - name: Фиаско
+    stress:
+      - 3
+    definition: >-
+      Полная неудача, провал задуманного предприятия. Обычно о фиаско говорят, когда результат
+      особенно разительно расходится с первоначальными ожиданиями.
+    synonyms:
+      - крах
+      - неудача
+      - провал
+    antonyms:
+      - триумф
+      - успех
+    relations:
+      - word: Триумф
+        type: opposite
+      - word: Фурор
+        type: opposite
   - name: Филигранный
     stress:
       - 7
@@ -131,3 +149,26 @@ words:
       - разочарование
     antonyms: []
     relations: []
+  - name: Фурор
+    stress:
+      - 4
+    definition: >-
+      Громкий успех, вызывающий всеобщее восхищение или удивление. Произвести фурор — значит не
+      просто понравиться публике, а заставить её ещё долго обсуждать увиденное.
+    synonyms:
+      - триумф
+      - шумный успех
+    antonyms:
+      - провал
+      - фиаско
+    relations:
+      - word: Аншлаг
+        type: related
+      - word: Овация
+        type: related
+      - word: Сенсация
+        type: related
+      - word: Триумф
+        type: related
+      - word: Фиаско
+        type: opposite

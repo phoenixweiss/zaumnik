@@ -137,7 +137,9 @@ words:
       - панегирик
       - похвала
     antonyms: []
-    relations: []
+    relations:
+      - word: Клакёр
+        type: related
   - name: Догма
     stress:
       - 2

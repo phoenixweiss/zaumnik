@@ -50,7 +50,9 @@ words:
       слово описывает прежде всего реакцию публики, а не достоверность новости.
     synonyms: []
     antonyms: []
-    relations: []
+    relations:
+      - word: Фурор
+        type: related
   - name: Сентенция
     stress:
       - 5
